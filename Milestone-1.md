@@ -56,7 +56,7 @@ As per the methodology setup by Pilone and Miles, our team was to meet regularly
 - **84** days from beginning of project to final deadline
 - Removing weekends yields a total pool of **60** working days
 - With a velocity of **0.3**, each team member can contribute **18** working days each
-- The total number of days for **4** team members would be **72**, yielding an excess of **12** working days
+- The total number of days for **4** team members would be **72**, yielding an excess of **7** working days
 
 ### Burndown
 [Insert a more useful, colorful burndown chart here]
