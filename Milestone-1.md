@@ -1,5 +1,11 @@
 This page will cover all of the information related to our Milestone 1 release. 
 
+### Milestone Goals
+For the first milestone, the team wanted to get more than just a basic level of functionality presented to the customer. Our goal was to get the basic Flask API setup with all of the templates we would need. Those templates might contain mock data or real data, but we wanted to at least have some visual representation of what the end result would be. In addition, we wanted to be able to demonstrate basic interactions with the database through the application. This included, but was not limited to, adding and editing members, checking members in and out, and having some basic logic behind band and dorm assignment. Our goal during the first release was to get not only a walking skeleton, but something with some more meat on its bones to demonstrate the end-product functionality. 
+
+### Development Abstract
+As per the methodology setup by Pilone and Miles, our team was to meet regularly via remote communications to discuss interactions we'd had with the customer. We had a good idea of what the end product would be based on the specifications we'd started out with and the user stories we were able to create during our time with the customer. Once we had gotten the user stories to a point where we could begin approximating effort, we exchanged emails and sent text messages to come up with a good understanding for each user story. Tasks were then added so that progress could be tracked at a more granular level. We chose to use Trello to work out of as it was something easy to use remotely and allowed for a great deal of transparency amongst the team members. As user stories bubbled to the top of the `To Do` list, they would get moved into `In Progress` and assigned to a team member. Once the code had been reviewed, it would get moved to `Completed` and merged back into Github. 
+
 ### User Stories
 - [US2](https://trello.com/c/0JwAukfY/18-us2-enter-new-application-into-the-system-3-days) - Enter new application into the system
 - [US6](https://trello.com/c/Tj69WORf/9-us6-generate-letters-for-rejected-applications-5-days) - Generate letters for rejected applications
@@ -45,9 +51,17 @@ This page will cover all of the information related to our Milestone 1 release.
 - [US28](https://trello.com/c/w4cwulxd/31-us28-edit-existing-member-3-days) - Estimated time of 3 days
 
 ### Velocity
+> Note: This was based on what we had estimated out for the entire project. Milestone 1 encompasses all of what we were able to deliver in that first set of iterations. 
+- Total estimated work would take **65 days** of development time. 
+- **84** days from beginning of project to final deadline
+- Removing weekends yields a total pool of **60** working days
+- With a velocity of **0.3**, each team member can contribute **18** working days each
+- The total number of days for **4** team members would be **72**, yielding an excess of **12** working days
 
 ### Burndown
+[Insert a more useful, colorful burndown chart here]
 
 ### Results
+We were able to deliver most of what we had set out to do by the end of the first milestone release. 
 
 ### Issues
