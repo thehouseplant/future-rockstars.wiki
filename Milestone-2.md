@@ -23,6 +23,21 @@ This milestone placed more of an emphasis wrapping up existing user stories, enf
 - [US40](https://trello.com/c/Tucat6s7/44-us40-add-phone-number-for-camp-members-for-further-contact-1-day) - Add phone number for camp members for further contact
 
 ### Estimations
+- [US1](https://trello.com/c/wez3X7IE/22-us1-deny-member-application-because-of-a-failed-payment-2-days) - Estimated time of 2 days
+- [US2](https://trello.com/c/0QmSMeJH/23-us3-deny-member-application-because-of-lack-of-paperwork-2-days) - Estimated time of 2 days
+- [US5](https://trello.com/c/loVyro6e/25-us5-rank-members-from-best-to-worst-based-on-their-chosen-talent-2-days) - Estimated time of 2 days
+- [US11](https://trello.com/c/YfRMJudS/14-us11-make-note-of-whether-or-not-members-brought-the-appropriate-forms-3-days) - Estimated time of 3 days
+- [US24](https://trello.com/c/nvqfEmTz/11-us24-ensure-that-children-chosen-to-be-paired-are-covered-during-processing-10-days) - Estimated time of 10 days
+- [US30](https://trello.com/c/BI10M26W/34-us30-implement-an-age-limit-when-adding-or-editing-members-3-days) - Estimated time of 3 days
+- [US31](https://trello.com/c/Q3KgMkfw/35-us31-prevent-applications-from-being-entered-outside-of-a-prescribed-window-of-time-5-days) - Estimated time of 5 days
+- [US32](https://trello.com/c/8g5W2ez3/36-us32-rank-members-by-how-proficient-they-are-with-their-chosen-instrument-5-days) - Estimated time of 5 days
+- [US33](https://trello.com/c/bHCRturQ/37-us33-create-system-for-continuous-integration-10-days) - Estimated time of 10 days
+- [US34](https://trello.com/c/qYdIKQUs/38-us34-offer-the-option-to-randomize-results-when-assigning-members-to-dorms-3-days) - Estimated time of 3 days
+- [US35](https://trello.com/c/p19PciG7/39-us35-offer-the-option-to-randomize-results-when-assigning-members-to-bands-3-days) - Estimated time of 3 days
+- [US36](https://trello.com/c/yOdqsqCp/40-us36-organize-camp-members-by-camp-session-and-allow-switching-between-sessions-5-days) - Estimated time of 5 days
+- [US37](https://trello.com/c/4ugr6Vqy/41-us37-add-basic-form-validation-for-new-and-edit-member-forms-3-days) - Estimated time of 3 days
+- [US38](https://trello.com/c/2KM6F2x9/42-us38-prevent-applications-from-being-checked-in-without-the-appropriate-forms-and-items-3-days) - Estimated time of 3 days
+- [US40](https://trello.com/c/Tucat6s7/44-us40-add-phone-number-for-camp-members-for-further-contact-1-day) - Estimated time of 1 day
 
 ### Velocity
 
