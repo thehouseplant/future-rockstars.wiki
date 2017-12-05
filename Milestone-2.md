@@ -45,6 +45,7 @@ The second iteration was primarily focused on enhancing the methodology that had
 ### Burndown
 
 ### Results
+The second milestone ran into issues regarding refactoring, testing, and tying everything together via the system for continuous integration. Because of these problems, the development cycle slowed by a fair amount. Not all of the features that were originally outlined were delivered, but the base functionality was solid and other features were added to help cover additional requirements from the client. Overall, the algorithms for assigning bands and dorms were improved, the code was better structured, tests were created, a system of continuous integration was established, and overall the team helped to create a better development pipeline throughout the iteration. 
 
 ### Issues
 - Writing or re-writing test cases created a great deal of difficulty when working with regression testing
