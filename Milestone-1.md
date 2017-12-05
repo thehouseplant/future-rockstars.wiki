@@ -59,7 +59,7 @@ As per the methodology setup by Pilone and Miles, our team was to meet regularly
 - The total number of days for **4** team members would be **72**, yielding an excess of **7** working days
 
 ### Burndown
-[Insert a more useful, colorful burndown chart here]
+![image](https://user-images.githubusercontent.com/6888561/33616667-6672cf3e-d992-11e7-9f98-19474213aafa.png)
 
 ### Results
 We were able to deliver most of what we had set out to do by the end of the first milestone release. We ran into some issues that will be outlined below, but mainly we discovered many new user stories as we stepped through and completed the ones that we'd set out to do originally. The "meaty" walking skeleton lumbered to life and we were able to demonstrate a solid amount of functionality given the short amount of time we'd allotted for the first milestone. The algorithms need to be improved upon, additional metadata added to the camp members, checks and balances need to be created to ensure consistency in the data, and the user interface still has a ways to go before we will feel comfortable handing it off. We also need to increase our efforts on testing as we begin to move into making use of a continuous integration system to expedite our workflow. We also need to ensure that all members are familiar with Git and are able to contribute without going through Sean. 
