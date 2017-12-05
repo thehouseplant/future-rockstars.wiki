@@ -43,6 +43,7 @@ The second iteration was primarily focused on enhancing the methodology that had
 ### Velocity
 
 ### Burndown
+![image](https://user-images.githubusercontent.com/6888561/33616667-6672cf3e-d992-11e7-9f98-19474213aafa.png)
 
 ### Results
 The second milestone ran into issues regarding refactoring, testing, and tying everything together via the system for continuous integration. Because of these problems, the development cycle slowed by a fair amount. Not all of the features that were originally outlined were delivered, but the base functionality was solid and other features were added to help cover additional requirements from the client. Overall, the algorithms for assigning bands and dorms were improved, the code was better structured, tests were created, a system of continuous integration was established, and overall the team helped to create a better development pipeline throughout the iteration. 
