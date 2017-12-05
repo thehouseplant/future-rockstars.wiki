@@ -41,6 +41,12 @@ The second iteration was primarily focused on enhancing the methodology that had
 - [US40](https://trello.com/c/Tucat6s7/44-us40-add-phone-number-for-camp-members-for-further-contact-1-day) - Estimated time of 1 day
 
 ### Velocity
+> Note: This was based on what we had estimated out for the entire project. Milestone 2 encompasses all of what we were able to deliver in that second iteration. 
+- Total estimated development time was increased by 20 days
+- **84** days from beginning of project to final deadline
+- Removing weekends yields a total pool of **60** working days
+- With a velocity of **0.3**, each team member can contribute **18** working days each
+- The total number of days for **4** team members would be **72**, yielding a deficit of **13** working days
 
 ### Burndown
 ![image](https://user-images.githubusercontent.com/6888561/33616667-6672cf3e-d992-11e7-9f98-19474213aafa.png)
