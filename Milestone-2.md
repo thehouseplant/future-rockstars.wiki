@@ -47,3 +47,6 @@ The second iteration was primarily focused on enhancing the methodology that had
 ### Results
 
 ### Issues
+- Writing or re-writing test cases created a great deal of difficulty when working with regression testing
+- Continuous integration systems were a bit of a struggle to configure initially, but one of the easiest to get started was chosen ([Travis-CI](https://travis-ci.org/))
+- Refactoring code introduced a great deal of bugs that slowed down the development of new features
